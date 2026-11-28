@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fanlihe3.github.io/yingshirukou/sitemap.xml
